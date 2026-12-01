@@ -4,19 +4,11 @@ Biostatistician and bioinformatician building reproducible R pipelines
 for clinical and omics data.
 
 - **Now:** Biostatistician and Team Lead at IPPMed: clinical research data,
-  R workflows, output review and mentoring
+  R workflows
 - **Background:** 5 years of experimental neurobiology and bioinformatics,
   followed by 3 years in clinical research data
 - **Tools:** R · Python · Git
-- **Currently learning:** CDISC standards (SDTM, ADaM)
-
-## Featured work
-
-| Project | Focus |
-|---|---|
-| [Phosphoproteomics_of_stress](https://github.com/nataliyatrushina/Phosphoproteomics_of_stress) | Tested R pipeline for label-free phosphoproteomics (PEAKS Online exports), runnable on synthetic data |
-| [BioSketchMapper](https://github.com/nataliyatrushina/BioSketchMapper) | Python app that maps omics values onto hand-drawn or textbook pathway sketches |
-| [2D MT organisation analysis](https://github.com/Department-of-Neurobiology/2D-MT-Organization-Analysis-Post-SIFNE) | Quantification of microtubule organisation from super-resolution microscopy |
+- **Currently learning:** CDISC standards (SDTM, ADaM), Databricks
 
 ## Beyond public repositories
 
