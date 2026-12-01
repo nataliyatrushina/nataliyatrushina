@@ -1,27 +1,31 @@
-## Hi there 👋
+# Nataliya Trushina
 
-I am Nataliya, a bioinformatician and biostatistician working at the
-intersection of biomedical research, statistics and reproducible computing.
+Biostatistician and bioinformatician building reproducible R pipelines
+for clinical and omics data.
 
-My work focuses on:
+- **Now:** Biostatistician and Team Lead at IPPMed: clinical research data,
+  R workflows, output review and mentoring
+- **Background:** 5 years of experimental neurobiology and bioinformatics,
+  followed by 3 years in clinical research data
+- **Tools:** R · Python · Git
+- **Currently learning:** CDISC standards (SDTM, ADaM)
 
-- Clinical and statistical analysis of biomedical data
-- Bioinformatics, omics and quantitative biology
-- Reproducible research and automated analytical workflows in R
-- Translating complex datasets into meaningful scientific insights
+## Featured work
 
-I am particularly interested in scalable analytical pipelines,
-clinical data standards and interdisciplinary life-science research.
+| Project | Focus |
+|---|---|
+| [Phosphoproteomics_of_stress](https://github.com/nataliyatrushina/Phosphoproteomics_of_stress) | Tested R pipeline for label-free phosphoproteomics (PEAKS Online exports), runnable on synthetic data |
+| [BioSketchMapper](https://github.com/nataliyatrushina/BioSketchMapper) | Python app that maps omics values onto hand-drawn or textbook pathway sketches |
+| [2D MT organisation analysis](https://github.com/Department-of-Neurobiology/2D-MT-Organization-Analysis-Post-SIFNE) | Quantification of microtubule organisation from super-resolution microscopy |
 
-### Beyond public repositories
+## Beyond public repositories
 
-Much of my professional coding takes place in private repositories.
-The visualization below provides a glimpse into my ongoing work in
-statistical analysis, scientific reporting and workflow automation,
-without exposing confidential research data or source code.
+Most of my professional code lives in private repositories because it
+involves confidential research data. The chart below summarises that
+activity without exposing data or code.
 
-<img src="git_activity_plot.png" alt="Programming activity outside public GitHub repositories" width="500">
+<img src="git_activity_plot.png" alt="Programming activity outside public GitHub repositories" width="800">
 
-Git activity captures only the computational component of my work. My professional responsibilities also include scientific and medical writing, preparation of publications and presentations, methodological discussions, and collaboration with clinical research teams.
+Publications: [Google Scholar](https://scholar.google.com/citations?user=yv2-6VwAAAAJ&hl=en)
 
-Last updated: 25<sup>th</sup> November 2026
+Last updated: December 2026
