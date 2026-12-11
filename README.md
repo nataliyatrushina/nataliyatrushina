@@ -3,7 +3,7 @@
 Biostatistician and bioinformatician building reproducible R pipelines
 for clinical and omics data.
 
-🌐 [Research portfolio](https://nataliyatrushina.github.io/research/): an interactive map of my research topics and methods, with publications and CV
+🌐 [Research portfolio](https://nataliyatrushina.github.io/research/) ← an interactive map of my research topics and methods, with publications and CV
 
 - **Now:** Biostatistician and Team Lead at IPPMed: clinical research data,
   R workflows
