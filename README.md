@@ -3,14 +3,16 @@
 Biostatistician and bioinformatician building reproducible R pipelines
 for clinical and omics data.
 
-🌐 [Research portfolio](https://nataliyatrushina.github.io/research/) ← an interactive map of my research topics and methods, with publications and CV
+🌐 [Research portfolio](https://nataliyatrushina.github.io/research/) ← an interactive map of my research topics and methods, with publications and CV.
+
+Also an ongoing experiment in agentic development.
 
 - **Now:** Biostatistician and Team Lead at IPPMed: clinical research data,
   R workflows
 - **Background:** 5 years of experimental neurobiology and bioinformatics,
   followed by 3 years in clinical research data
 - **Tools:** R · Python · Git
-- **Currently learning:** CDISC standards (SDTM, ADaM), Databricks
+- **Currently learning:** CDISC standards (SDTM, ADaM), Databricks, agentic development
 
 ## Beyond public repositories
 
