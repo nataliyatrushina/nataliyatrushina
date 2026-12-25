@@ -11,7 +11,17 @@ Also an ongoing experiment in agentic development.
 - **Background:** 5 years of experimental neurobiology and bioinformatics,
   followed by 3 years in clinical research data
 - **Tools:** R · Python · Git
-- **Currently learning:** CDISC standards (SDTM, ADaM), Databricks, agentic development
+- **Currently learning:** Databricks, agentic development
+
+### Clinical data standards (CDISC): learning by building
+Practice project with public example data from the pharmaverse ([code](https://github.com/nataliyatrushina/clinical-programming-assessment/tree/question-4-python)):
+
+* **SDTM:** disposition data created from raw records with `sdtm.oak`
+* **ADaM:** subject-level dataset (ADSL) derived with `admiral`
+* **Tables and figures:** adverse event summaries with `gtsummary` and `ggplot2`
+* **Checks:** results compared with the pharmaverse reference datasets
+* **Python and teal:** a small app that answers questions about adverse events (prototype with a mock language model)
+* **Next:** laboratory and biomarker data
 
 ## Beyond public repositories
 
