@@ -23,10 +23,6 @@ Practice project with public example data from the pharmaverse ([code](https://g
 * **Python and teal:** a small app that answers questions about adverse events (prototype with a mock language model)
 * **Next:** laboratory and biomarker data
 
-**Smaller tools**
-
-[manuscript-reference-pdfs](https://github.com/nataliyatrushina/manuscript-reference-pdfs) — matches a manuscript's reference list against a local PDF library by DOI and title, and retrieves what is missing via Unpaywall.
-
 ## Beyond public repositories
 
 Most of my professional code lives in private repositories because it
@@ -38,3 +34,8 @@ activity without exposing data or code.
 Publications: [Google Scholar](https://scholar.google.com/citations?user=yv2-6VwAAAAJ&hl=en)
 
 Last updated: December 2026
+
+
+**Smaller tools**
+
+[manuscript-reference-pdfs](https://github.com/nataliyatrushina/manuscript-reference-pdfs) — matches a manuscript's reference list against a local PDF library by DOI and title, and retrieves what is missing via Unpaywall.
