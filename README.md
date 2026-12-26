@@ -13,7 +13,7 @@ Also an ongoing experiment in agentic development.
 - **Tools:** R · Python · Git
 - **Currently learning:** Databricks, agentic development
 
-### Clinical data standards (CDISC): learning by building
+## Clinical data standards (CDISC): learning by building
 Practice project with public example data from the pharmaverse ([code](https://github.com/nataliyatrushina/clinical-programming-assessment/tree/question-4-python)):
 
 * **SDTM:** disposition data created from raw records with `sdtm.oak`
@@ -22,6 +22,10 @@ Practice project with public example data from the pharmaverse ([code](https://g
 * **Checks:** results compared with the pharmaverse reference datasets
 * **Python and teal:** a small app that answers questions about adverse events (prototype with a mock language model)
 * **Next:** laboratory and biomarker data
+
+**Smaller tools**
+
+[manuscript-reference-pdfs](https://github.com/nataliyatrushina/manuscript-reference-pdfs) — matches a manuscript's reference list against a local PDF library by DOI and title, and retrieves what is missing via Unpaywall.
 
 ## Beyond public repositories
 
