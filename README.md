@@ -25,7 +25,7 @@ Practice project with public example data from the pharmaverse ([code](https://g
 
 ## Smaller tools
 
-[manuscript-reference-pdfs](https://github.com/nataliyatrushina/manuscript-reference-pdfs) — matches a manuscript's reference list against a local PDF library by DOI and title, and retrieves what is missing via Unpaywall.
+[manuscript-reference-pdfs](https://github.com/nataliyatrushina/manuscript-reference-pdfs): matches a manuscript's reference list against a local PDF library by DOI and title, and retrieves what is missing via Unpaywall.
 
 
 ## Beyond public repositories
